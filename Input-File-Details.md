@@ -32,6 +32,7 @@ from janus import gcam_usa_price_converter
 convert_gcam_usa_prices('<full_path/gcam_profits.csv', '<full_path/profits_out.csv>', '<full_path/key_file,csv>', <nc>, <nt>, <year>)
 ```
 `gcam_profits.csv`: Full profit output from GCAM-USA; columns should be 'scenario', 'region', 'sector', followed by n columns of price in each modeled year with the model year as the column name.
+
 `profits_out.csv`: first row is the crop ID, with the number of columns equal to the number of crops. The number of rows is equal to the number of model years + 1
 
 ### Other Profits data
